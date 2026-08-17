@@ -1,0 +1,6 @@
+write inside
+esc i
+esc :wq
+wq
+
+
